@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+**/*.dll
+**/*.pdb
+**/*.cache
+**/rjsmcshtml.dswa.cache.json
+**/rjsmrazor.dswa.cache.json
