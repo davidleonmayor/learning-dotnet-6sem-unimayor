@@ -1,0 +1,12 @@
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/bin/Debug/net10.0/Repository.deps.json
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/bin/Debug/net10.0/Repository.dll
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/bin/Debug/net10.0/Repository.pdb
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.csproj.AssemblyReference.cache
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.GeneratedMSBuildEditorConfig.editorconfig
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.AssemblyInfoInputs.cache
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.AssemblyInfo.cs
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.csproj.CoreCompileInputs.cache
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.dll
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/refint/Repository.dll
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/Repository.pdb
+/home/jdavidleonch/develop/university/web2/Numeros2/Repository/obj/Debug/net10.0/ref/Repository.dll
